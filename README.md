@@ -1,3 +1,5 @@
+> **Moved.** This project now lives in [`hardening-labs/weir`](https://github.com/Unskilled0ne/hardening-labs/tree/main/weir) with its full history. This repository is archived.
+
 # weir
 
 **Rate limiting proven both ways in CI: a burst gets throttled on the limited endpoint and sails through on the open one.**
